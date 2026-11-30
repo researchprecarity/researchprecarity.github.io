@@ -19,11 +19,12 @@ display:none !important;
 The **Research Precarity Working Group** is a collective grassroots initiative taking action to reduce the level and impact of employment precarity across research-related careers in higher education institutions.
 
 <p style="text-align:center; margin:1.5em 0;">
-  <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=7qe9Z4D970GskTWEGCkKHklQeudWQ3VDhXBF5cHv0J1UMTZXTkVXMVg3SVpTNjNHMDRHS0JBRkhOMS4u" target="_blank" rel="noopener" 
+  <a href="https://forms.cloud.microsoft/Pages/ShareFormPage.aspx?id=7qe9Z4D970GskTWEGCkKHklQeudWQ3VDhXBF5cHv0J1UMTZXTkVXMVg3SVpTNjNHMDRHS0JBRkhOMS4u&sharetoken=lSakAB6l7j82AHFLhGQT" target="_blank" rel="noopener" 
      style="display:inline-block; padding:12px 24px; background-color:#4db6ac; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold; transition: background-color 0.3s ease;">
     Sign up to join the Research Precarity Working Group
   </a>
-</p>
+</p></p> <p></p>
+<b> Contact: <a href="mailto:researchprecarity@gmail.com>researchprecarity@gmail.com</a></b></p>
 
 <hr style="border:1px solid #4db6ac; margin:2em 0;">
 <style>
@@ -140,7 +141,7 @@ alt="Research Precarity Working Group">
 <li><strong>Workstream 3: Making the Ask</strong> – Coordinating calls to action with funders, institutions, and sector bodies.</li>
 </ul>
 <p style="text-align:center; margin:1.5em 0;">
-  <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=7qe9Z4D970GskTWEGCkKHklQeudWQ3VDhXBF5cHv0J1UMTZXTkVXMVg3SVpTNjNHMDRHS0JBRkhOMS4u" target="_blank" rel="noopener" 
+  <a href="https://forms.cloud.microsoft/Pages/ShareFormPage.aspx?id=7qe9Z4D970GskTWEGCkKHklQeudWQ3VDhXBF5cHv0J1UMTZXTkVXMVg3SVpTNjNHMDRHS0JBRkhOMS4u&sharetoken=lSakAB6l7j82AHFLhGQT" target="_blank" rel="noopener" 
      style="display:inline-block; padding:12px 24px; background-color:#4db6ac; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold; transition: background-color 0.3s ease;">
     Sign up to join the Research Precarity Working Group
   </a>
