@@ -23,8 +23,7 @@ The **Research Precarity Working Group** is a collective grassroots initiative t
      style="display:inline-block; padding:12px 24px; background-color:#4db6ac; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold; transition: background-color 0.3s ease;">
     Sign up to join the Research Precarity Working Group
   </a>
-</p></p> <p></p>
-<b> Contact: <a href="mailto:researchprecarity@gmail.com>researchprecarity@gmail.com</a></b></p>
+  Contact: <a href="mailto:researchprecarity@gmail.com>researchprecarity@gmail.com
 
 <hr style="border:1px solid #4db6ac; margin:2em 0;">
 <style>
