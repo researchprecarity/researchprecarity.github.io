@@ -1,6 +1,7 @@
 ---
 title: Research Precarity Working Group
 ---
+<meta name="google-site-verification" content="Wdrys3E6RP7faxzWk3WhhMJmWCJ2NUPqSRmxaJxm7Ec" />
 <style>
 .site-title,
 .site-name,
