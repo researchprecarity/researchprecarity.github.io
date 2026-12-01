@@ -1,7 +1,9 @@
 ---
 title: Research Precarity Working Group
 ---
-<meta name="google-site-verification" content="Wdrys3E6RP7faxzWk3WhhMJmWCJ2NUPqSRmxaJxm7Ec" />
+<meta name="google-site-verification" content="Wdrys3E6RP7faxzWk3WhhMJmWCJ2NUPqSRmxaJxm7Ec" /> <title>Research Precarity Working Group | Tackling Employment Precarity in Research</title>
+
+<meta name="description" content="The Research Precarity Working Group brings together researchers, universities, funders and sector organisations to tackle employment precarity and build more sustainable research careers across the UK." />
 <style>
 .site-title,
 .site-name,
