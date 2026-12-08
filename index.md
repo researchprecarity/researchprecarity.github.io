@@ -1,6 +1,4 @@
-<!doctype html>
-<html lang="en-GB">
-  <head><meta name="description" content="The UK Research Precarity Working Group brings researchers, universities, funders and sector organisations together to address insecure research employment and build more sustainable research careers." /><script src="/.well-known/figma/preview.js" blocking="render"></script>
+ <head><meta name="description" content="The UK Research Precarity Working Group brings researchers, universities, funders and sector organisations together to address insecure research employment and build more sustainable research careers." /><script src="/.well-known/figma/preview.js" blocking="render"></script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
